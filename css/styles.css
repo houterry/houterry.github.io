@@ -144,7 +144,8 @@ h1, h2, h3 { letter-spacing: -.01em; }
   margin: 1.25rem 0 2.25rem;
   background: var(--btn);
   color: var(--btn-text);
-  padding: .7rem 1.6rem;
+  padding: .45rem 1.1rem;
+  font-size: .9rem;
   border-radius: 999px;
   font-weight: 600;
   box-shadow: var(--shadow-sm);
@@ -153,10 +154,6 @@ h1, h2, h3 { letter-spacing: -.01em; }
 .hero__cta:hover { background: #fff; transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .hero__contact {
   text-align: center;
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 1.5rem 1.75rem;
   max-width: 360px;
 }
 .hero__contact h2 { margin: 0 0 .85rem; font-size: 1.15rem; }
