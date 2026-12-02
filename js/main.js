@@ -2,7 +2,8 @@
    Terry Hou's Portfolio — interactions
    - mobile nav toggle
    - back-to-top button
-   - image carousel(s)
+   - image carousel(s) with dot indicators
+   - scroll-reveal animation for .reveal elements
    =========================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -30,17 +31,51 @@ document.addEventListener("DOMContentLoaded", () => {
     const slides = track ? track.children.length : 0;
     let index = 0;
 
+    // Build dot indicators
+    let dots = [];
+    if (slides > 1) {
+      const dotsWrap = document.createElement("div");
+      dotsWrap.className = "carousel__dots";
+      for (let i = 0; i < slides; i++) {
+        const dot = document.createElement("button");
+        dot.className = "carousel__dot" + (i === 0 ? " is-active" : "");
+        dot.setAttribute("aria-label", `Go to slide ${i + 1}`);
+        dot.addEventListener("click", () => goTo(i));
+        dotsWrap.appendChild(dot);
+        dots.push(dot);
+      }
+      carousel.appendChild(dotsWrap);
+    }
+
     const update = () => {
       track.style.transform = `translateX(-${index * 100}%)`;
+      dots.forEach((d, i) => d.classList.toggle("is-active", i === index));
     };
-    const go = (dir) => {
-      index = (index + dir + slides) % slides;
-      update();
-    };
+    const goTo = (i) => { index = (i + slides) % slides; update(); };
+    const go = (dir) => goTo(index + dir);
 
     const prev = carousel.querySelector(".carousel__btn--prev");
     const next = carousel.querySelector(".carousel__btn--next");
     if (prev) prev.addEventListener("click", () => go(-1));
     if (next) next.addEventListener("click", () => go(1));
   });
+
+  /* ---- Scroll reveal ---- */
+  const revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && revealEls.length) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-in");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+    );
+    revealEls.forEach((el) => observer.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-in"));
+  }
 });

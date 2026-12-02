@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Resume — Terry Hou's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -21,20 +24,21 @@
   </nav>
 
   <main class="page">
-    <h1>Resume</h1>
+    <h1 class="reveal">Resume</h1>
+    <p class="note reveal">CONTENT SLOT — Resume. Swap the subtitle below and point the button at your PDF.</p>
 
-    <p class="note">CONTENT SLOT — Resume. Pick one of the approaches below and delete the rest.</p>
+    <div class="resume-panel reveal">
+      <div class="resume-panel__icon">&#128196;</div>
+      <h2>Terry Hou</h2>
+      <p>2A Environmental Engineering · University of Waterloo</p>
+      <a class="hero__cta" href="assets/terry-hou-resume.pdf" download>Download Resume (PDF)</a>
+    </div>
 
-    <!-- Option A: download button -->
-    <p><a class="hero__cta" href="assets/terry-hou-resume.pdf" download>Download my resume (PDF)</a></p>
-
-    <!-- Option B: embed the PDF inline (uncomment to use)
+    <!-- Alternative: embed the PDF inline instead of the panel above
     <div class="video-wrap" style="padding-top:130%;">
       <iframe src="assets/terry-hou-resume.pdf" title="Resume"></iframe>
     </div>
     -->
-
-    <!-- Option C: write it out as HTML (education, skills, etc.) -->
   </main>
 
   <footer class="footer">© <span id="year"></span> Terry Hou</footer>

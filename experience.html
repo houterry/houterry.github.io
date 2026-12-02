@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Experience — Terry Hou's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -21,18 +24,36 @@
   </nav>
 
   <main class="page">
-    <h1>Experience</h1>
+    <h1 class="reveal">Experience</h1>
+    <p class="note reveal">CONTENT SLOT — Experience. Duplicate the <code>.timeline__item</code> block below per role, most recent first.</p>
 
-    <p class="note">CONTENT SLOT — Experience. Duplicate the block below per role.</p>
+    <div class="timeline">
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__content">
+          <div class="timeline__date">Month Year – Month Year</div>
+          <h3>Role / Position</h3>
+          <p class="timeline__org">Company · Location</p>
+          <ul>
+            <li>What you did / accomplished.</li>
+            <li>Another bullet.</li>
+          </ul>
+        </div>
+      </div>
 
-    <section style="margin: 2rem 0;">
-      <h3 style="margin-bottom:.25rem;">Role / Position</h3>
-      <p style="color:var(--text-muted); margin:0;">Company · Location · Month Year – Month Year</p>
-      <ul>
-        <li>What you did / accomplished.</li>
-        <li>Another bullet.</li>
-      </ul>
-    </section>
+      <div class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__content">
+          <div class="timeline__date">Month Year – Month Year</div>
+          <h3>Role / Position</h3>
+          <p class="timeline__org">Company · Location</p>
+          <ul>
+            <li>What you did / accomplished.</li>
+            <li>Another bullet.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer class="footer">© <span id="year"></span> Terry Hou</footer>

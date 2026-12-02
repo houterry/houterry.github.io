@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Travel — Terry Hou's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -21,23 +24,23 @@
   </nav>
 
   <main class="page">
-    <h1>Travel</h1>
-    <p class="note">CONTENT SLOT — Travel. Add photos to assets/images/ and drop them into the grid below.</p>
+    <h1 class="reveal">Travel</h1>
+    <p class="note reveal">CONTENT SLOT — Travel. Upload photos to <code>assets/images/</code> and duplicate a tile below per photo.</p>
   </main>
 
-  <!-- Reusing the projects grid for a simple photo gallery -->
+  <!-- Reusing the project-card styling for a simple photo gallery -->
   <div class="projects-grid">
-    <div class="project-card">
+    <div class="project-card reveal">
       <img src="assets/images/travel-1.jpg" alt="Travel photo"
-           onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+           onerror="this.style.display='none'; this.parentElement.style.background='#222';" />
     </div>
-    <div class="project-card">
+    <div class="project-card reveal">
       <img src="assets/images/travel-2.jpg" alt="Travel photo"
-           onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+           onerror="this.style.display='none'; this.parentElement.style.background='#222';" />
     </div>
-    <div class="project-card">
+    <div class="project-card reveal">
       <img src="assets/images/travel-3.jpg" alt="Travel photo"
-           onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+           onerror="this.style.display='none'; this.parentElement.style.background='#222';" />
     </div>
   </div>
 

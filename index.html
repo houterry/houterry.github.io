@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terry Hou's Portfolio</title>
   <meta name="description" content="Portfolio of Terry Hou — 2A Environmental Engineering student." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -27,7 +30,7 @@
     <div class="hero__panel">
       <h1 class="hero__title">Terry Hou's<br />Portfolio</h1>
 
-      <div class="hero__intro">
+      <div class="hero__intro reveal">
         <p>Hi, I'm Terry, a 2A Environmental Engineering student with a strong interest in
           water treatment, sustainable design, CAD, and hands-on problem-solving. I enjoy
           taking ideas from concept to testing and finding practical ways to improve them.</p>
@@ -36,9 +39,9 @@
           and taking on new challenges.</p>
       </div>
 
-      <a href="projects.html" class="hero__cta">See My Projects!</a>
+      <a href="projects.html" class="hero__cta reveal">See My Projects!</a>
 
-      <div class="hero__contact">
+      <div class="hero__contact reveal">
         <h2>Contact Me!</h2>
         <p><a href="mailto:t2hou@uwaterloo.ca">t2hou@uwaterloo.ca</a></p>
         <p><a href="tel:+12894006936">+1 (289) 400-6936</a></p>
@@ -55,15 +58,15 @@
 
   <!-- ============ PROJECTS PREVIEW ============ -->
   <section class="section section--hero-head" id="projects">
-    <h2 class="section__title">My Projects</h2>
-    <p class="section__subtitle">Some Recent Completed/Ongoing Projects</p>
+    <h2 class="section__title reveal">My Projects</h2>
+    <p class="section__subtitle reveal">Some Recent Completed/Ongoing Projects</p>
     <span class="chevron" aria-hidden="true"></span>
   </section>
 
   <div class="projects-grid">
     <!-- PROJECT CARD — duplicate this block per project.
          Point href to the detail page, and swap the image. -->
-    <a class="project-card" href="projects/run-it-back.html">
+    <a class="project-card reveal" href="projects/run-it-back.html">
       <img src="assets/images/run-it-back-thumb.jpg" alt="Run It Back robot"
            onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
       <div class="project-card__overlay">
@@ -72,7 +75,7 @@
       </div>
     </a>
 
-    <a class="project-card" href="#">
+    <a class="project-card reveal" href="#">
       <img src="assets/images/project-2-thumb.jpg" alt="Project 2"
            onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
       <div class="project-card__overlay">
@@ -81,7 +84,7 @@
       </div>
     </a>
 
-    <a class="project-card" href="#">
+    <a class="project-card reveal" href="#">
       <img src="assets/images/project-3-thumb.jpg" alt="Project 3"
            onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
       <div class="project-card__overlay">
