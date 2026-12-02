@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Terry Hou's Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html" class="is-active">Resume</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="travel.html">Travel</a></li>
+    </ul>
+    <span class="nav__brand">Terry Hou's Portfolio</span>
+    <button class="nav__toggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+
+  <main class="page">
+    <h1>Resume</h1>
+
+    <p class="note">CONTENT SLOT — Resume. Pick one of the approaches below and delete the rest.</p>
+
+    <!-- Option A: download button -->
+    <p><a class="hero__cta" href="assets/terry-hou-resume.pdf" download>Download my resume (PDF)</a></p>
+
+    <!-- Option B: embed the PDF inline (uncomment to use)
+    <div class="video-wrap" style="padding-top:130%;">
+      <iframe src="assets/terry-hou-resume.pdf" title="Resume"></iframe>
+    </div>
+    -->
+
+    <!-- Option C: write it out as HTML (education, skills, etc.) -->
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Terry Hou</footer>
+  <button class="to-top" aria-label="Back to top">&#8593;</button>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="js/main.js"></script>
+</body>
+</html>

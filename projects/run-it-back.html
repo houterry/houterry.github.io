@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Run It Back — Terry Hou's Portfolio</title>
+  <!-- NOTE: this file is one level down, so asset paths use ../ -->
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <ul class="nav__links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../projects.html" class="is-active">Projects</a></li>
+      <li><a href="../resume.html">Resume</a></li>
+      <li><a href="../experience.html">Experience</a></li>
+      <li><a href="../travel.html">Travel</a></li>
+    </ul>
+    <span class="nav__brand">Terry Hou's Portfolio</span>
+    <button class="nav__toggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+
+  <article class="detail">
+    <header class="detail__header">
+      <h1>Run It Back</h1>
+      <p>My second attempt at a 150g vertical spinner, achieving 2nd place, group C winner,
+         and most destructive awards at the F26 WATbots competition.</p>
+    </header>
+
+    <!-- ===== Image carousel ===== -->
+    <div class="carousel" data-carousel>
+      <div class="carousel__track">
+        <div class="carousel__slide">
+          <img src="../assets/images/run-it-back-1.jpg" alt="Run It Back with trophies"
+               onerror="this.style.minHeight='300px'; this.style.background='#333';" />
+        </div>
+        <div class="carousel__slide">
+          <img src="../assets/images/run-it-back-2.jpg" alt="Run It Back CAD annotations"
+               onerror="this.style.minHeight='300px'; this.style.background='#333';" />
+        </div>
+      </div>
+      <button class="carousel__btn carousel__btn--prev" aria-label="Previous">&#8249;</button>
+      <button class="carousel__btn carousel__btn--next" aria-label="Next">&#8250;</button>
+    </div>
+
+    <div class="detail__block">
+      <p>After the success of The Grand Sumatran, some major flaws were identified. The weapon
+         was too light and small, the chassis was too hard and unable to take hits, the wheels
+         had little clearance from the ground, and the very short bot made it easy for others to
+         get behind it. Taking all of this into account, I present Run It Back!</p>
+    </div>
+
+    <div class="detail__block">
+      <p>With 5 new solutions to previous issues:</p>
+      <p>1. The chassis was 1.4× wider, allowing us to keep our front facing the opponent and
+         giving us more control.<br />
+         2. The wheels had 3mm more clearance, this meant more traction, allowing us to turn
+         faster and have much more controlled motion.<br />
+         3. Much longer forks, giving us the advantage in head-to-head interactions and getting
+         opponents off the floor.<br />
+         4. The new weapon had 7mm more reach, and was 4× heavier than before, allowing us to
+         land devastating blows.<br />
+         5. New I-beam on our arms stopped them from shearing during matches.</p>
+    </div>
+
+    <div class="detail__block">
+      <p>With all these changes in place, Run It Back was off to the races. We dominated our
+         group, secured our spot in the playoffs, and seemed unstoppable. However, during the
+         finals, disaster struck when our opponent's robot accidentally flipped our power switch,
+         forcing us to lose the match. Despite the unfortunate ending, Run It Back was a much more
+         refined and reliable robot this time around. Looking back, we had the potential to win the
+         entire tournament, and it was only one major oversight that stood between us and the
+         championship!</p>
+    </div>
+
+    <!-- ===== Embedded video ===== -->
+    <div class="detail__block">
+      <div class="video-wrap">
+        <!-- Option A: local file (put it in assets/) -->
+        <video controls poster="../assets/images/run-it-back-video-poster.jpg">
+          <source src="../assets/run-it-back.mp4" type="video/mp4" />
+        </video>
+        <!-- Option B: YouTube — delete the <video> above and uncomment:
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                title="Run It Back match" allowfullscreen></iframe>
+        -->
+      </div>
+    </div>
+
+    <p style="text-align:center; margin-top:2rem;">
+      <a class="hero__cta" href="../projects.html">&#8592; Back to Projects</a>
+    </p>
+  </article>
+
+  <footer class="footer">© <span id="year"></span> Terry Hou</footer>
+  <button class="to-top" aria-label="Back to top">&#8593;</button>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
