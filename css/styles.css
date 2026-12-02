@@ -144,8 +144,8 @@ h1, h2, h3 { letter-spacing: -.01em; }
   margin: 1.25rem 0 2.25rem;
   background: var(--btn);
   color: var(--btn-text);
-  padding: .3rem .7rem;
-  font-size: .75rem;
+  padding: .15rem .35rem;
+  font-size: .4rem;
   border-radius: 999px;
   font-weight: 600;
   box-shadow: var(--shadow-sm);
