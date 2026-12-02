@@ -64,33 +64,96 @@
       <span class="chevron" aria-hidden="true"></span>
     </div>
 
+    <!-- 3x3 grid. Each card links to its own page in projects/.
+         Thumbnail images go in assets/images/ with the filename shown in src. -->
     <div class="projects-grid">
-      <!-- PROJECT CARD — duplicate this block per project.
-           Point href to the detail page, and swap the image. -->
+      <!-- 1 -->
       <a class="project-card reveal" href="projects/run-it-back.html">
-        <img src="assets/images/run-it-back-thumb.jpg" alt="Run It Back robot"
-             onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+        <img src="assets/images/run-it-back-thumb.jpg" alt="Run It Back"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
         <div class="project-card__overlay">
           <h3>Run It Back</h3>
-          <p>150g Vertical spinner — 2nd place, F26 WATbots</p>
+          <p>2WD vertical spinner</p>
         </div>
       </a>
 
-      <a class="project-card reveal" href="#">
-        <img src="assets/images/project-2-thumb.jpg" alt="Project 2"
-             onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+      <!-- 2 -->
+      <a class="project-card reveal" href="projects/i-am-an-evil-robot.html">
+        <img src="assets/images/i-am-an-evil-robot-thumb.jpg" alt="I Am an Evil Robot"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
         <div class="project-card__overlay">
-          <h3>Project Title</h3>
-          <p>Short description</p>
+          <h3>I Am an Evil Robot</h3>
+          <p>2WD vertical spinner, version 1</p>
         </div>
       </a>
 
-      <a class="project-card reveal" href="#">
-        <img src="assets/images/project-3-thumb.jpg" alt="Project 3"
-             onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+      <!-- 3 -->
+      <a class="project-card reveal" href="projects/helicopter.html">
+        <img src="assets/images/helicopter-thumb.jpg" alt="Helicopter"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
         <div class="project-card__overlay">
-          <h3>Project Title</h3>
-          <p>Short description</p>
+          <h3>Helicopter</h3>
+          <p>2WD horizontal spinner</p>
+        </div>
+      </a>
+
+      <!-- 4 -->
+      <a class="project-card reveal" href="projects/waturbine.html">
+        <img src="assets/images/waturbine-thumb.jpg" alt="WATurbine"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
+        <div class="project-card__overlay">
+          <h3>WATurbine</h3>
+          <p>Structural Lead, student design team</p>
+        </div>
+      </a>
+
+      <!-- 5 -->
+      <a class="project-card reveal" href="projects/watreat.html">
+        <img src="assets/images/watreat-thumb.jpg" alt="WATreat"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
+        <div class="project-card__overlay">
+          <h3>WATreat</h3>
+          <p>Co-founder</p>
+        </div>
+      </a>
+
+      <!-- 6 -->
+      <a class="project-card reveal" href="projects/minota-hagey.html">
+        <img src="assets/images/minota-hagey-thumb.jpg" alt="Minota Hagey Residence Design Project"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
+        <div class="project-card__overlay">
+          <h3>Minota Hagey Residence</h3>
+          <p>Design project</p>
+        </div>
+      </a>
+
+      <!-- 7 -->
+      <a class="project-card reveal" href="projects/grand-river-embankment.html">
+        <img src="assets/images/grand-river-embankment-thumb.jpg" alt="Grand River Embankment Project"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
+        <div class="project-card__overlay">
+          <h3>Grand River Embankment</h3>
+          <p>Embankment project</p>
+        </div>
+      </a>
+
+      <!-- 8 -->
+      <a class="project-card reveal" href="projects/hydrovision.html">
+        <img src="assets/images/hydrovision-thumb.jpg" alt="HydroVision"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
+        <div class="project-card__overlay">
+          <h3>HydroVision</h3>
+          <p>Project</p>
+        </div>
+      </a>
+
+      <!-- 9 -->
+      <a class="project-card reveal" href="projects/vex-17924a.html">
+        <img src="assets/images/vex-17924a-thumb.jpg" alt="VEX team 17924A"
+             onerror="this.style.display='none'; this.parentElement.style.background='#2a2a2e';" />
+        <div class="project-card__overlay">
+          <h3>VEX 17924A</h3>
+          <p>Team Captain</p>
         </div>
       </a>
     </div>
@@ -103,6 +166,7 @@
       <p class="note reveal">CONTENT SLOT — Experience. Duplicate the <code>.timeline__item</code> block below per role, most recent first.</p>
 
       <div class="timeline">
+        <!-- Experience 1 (most recent) -->
         <div class="timeline__item reveal">
           <div class="timeline__dot"></div>
           <div class="timeline__content">
@@ -116,6 +180,35 @@
           </div>
         </div>
 
+        <!-- Experience 2 -->
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__date">Month Year – Month Year</div>
+            <h3>Role / Position</h3>
+            <p class="timeline__org">Company · Location</p>
+            <ul>
+              <li>What you did / accomplished.</li>
+              <li>Another bullet.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__date">Month Year – Month Year</div>
+            <h3>Role / Position</h3>
+            <p class="timeline__org">Company · Location</p>
+            <ul>
+              <li>What you did / accomplished.</li>
+              <li>Another bullet.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Experience 4 -->
         <div class="timeline__item reveal">
           <div class="timeline__dot"></div>
           <div class="timeline__content">

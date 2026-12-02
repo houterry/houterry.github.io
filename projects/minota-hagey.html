@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minota Hagey Residence Design Project — Terry Hou's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <ul class="nav__links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#projects" class="is-active">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#resume">Resume</a></li>
+      <li><a href="../index.html#travel">Travel</a></li>
+    </ul>
+    <span class="nav__brand">Terry Hou's Portfolio</span>
+    <button class="nav__toggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+
+  <article class="detail">
+    <header class="detail__header reveal">
+      <h1>Minota Hagey Residence</h1>
+      <p>Design project</p>
+    </header>
+
+    <!-- Images: put files in assets/images/ and add/remove slides as needed -->
+    <div class="carousel reveal" data-carousel>
+      <div class="carousel__track">
+        <div class="carousel__slide">
+          <img src="../assets/images/minota-hagey-1.jpg" alt="Minota Hagey Residence"
+               onerror="this.style.minHeight='300px'; this.style.background='#2a2a2e';" />
+        </div>
+        <div class="carousel__slide">
+          <img src="../assets/images/minota-hagey-2.jpg" alt="Minota Hagey Residence"
+               onerror="this.style.minHeight='300px'; this.style.background='#2a2a2e';" />
+        </div>
+      </div>
+      <button class="carousel__btn carousel__btn--prev" aria-label="Previous">&#8249;</button>
+      <button class="carousel__btn carousel__btn--next" aria-label="Next">&#8250;</button>
+    </div>
+
+    <div class="detail__block reveal">
+      <!-- CONTENT SLOT: paste your project write-up here. Add more <p> tags for more paragraphs. -->
+      <p>Project description goes here.</p>
+    </div>
+
+    <p style="text-align:center; margin-top:2rem;">
+      <a class="hero__cta" href="../index.html#projects">&#8592; Back to Projects</a>
+    </p>
+  </article>
+
+  <footer class="footer">© <span id="year"></span> Terry Hou</footer>
+  <button class="to-top" aria-label="Back to top">&#8593;</button>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
