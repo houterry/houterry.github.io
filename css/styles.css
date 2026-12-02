@@ -138,10 +138,10 @@ h1, h2, h3 { letter-spacing: -.01em; }
   background-clip: text;
   color: transparent;
 }
-.hero__intro p { color: var(--text-soft); margin: 0 0 1rem; max-width: 46ch; }
+.hero__intro p { color: var(--text-soft); margin: 0 0 1rem; max-width: 40ch; }
 .hero__cta {
   display: inline-block;
-  margin: 2.25rem 0 2.25rem;
+  margin: 1rem 0 1rem;
   background: var(--btn);
   color: var(--btn-text);
   padding: .5rem .5rem;
