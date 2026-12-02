@@ -12,6 +12,33 @@ document.addEventListener("DOMContentLoaded", () => {
   const links = document.querySelector(".nav__links");
   if (toggle && links) {
     toggle.addEventListener("click", () => links.classList.toggle("is-open"));
+    links.querySelectorAll("a").forEach((a) =>
+      a.addEventListener("click", () => links.classList.remove("is-open"))
+    );
+  }
+
+  /* ---- Scroll-spy: highlight the nav link for the section in view ---- */
+  const navLinks = document.querySelectorAll(".nav__links a[data-nav]");
+  if (navLinks.length) {
+    const sections = [...navLinks]
+      .map((link) => document.getElementById(link.dataset.nav))
+      .filter(Boolean);
+
+    if ("IntersectionObserver" in window && sections.length) {
+      const spy = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              navLinks.forEach((link) =>
+                link.classList.toggle("is-active", link.dataset.nav === entry.target.id)
+              );
+            }
+          });
+        },
+        { rootMargin: "-45% 0px -50% 0px", threshold: 0 }
+      );
+      sections.forEach((section) => spy.observe(section));
+    }
   }
 
   /* ---- Back to top ---- */

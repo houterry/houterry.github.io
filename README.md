@@ -6,17 +6,17 @@ A plain static website (HTML/CSS/JS, no build step) hosted free on GitHub Pages.
 
 ## Structure
 
+One-page scrolling portfolio: **About → Projects → Experience → Resume → Travel**,
+all inside `index.html`, with a sticky nav that smooth-scrolls between sections
+and highlights whichever one is in view.
+
 ```
 houterry.github.io/
-├── index.html            # Home: split hero + nav + "My Projects" preview
-├── projects.html         # Projects listing
-├── resume.html           # Resume (download / embed / HTML)
-├── experience.html       # Experience
-├── travel.html           # Travel gallery
+├── index.html            # Everything: About (hero) + Projects + Experience + Resume + Travel
 ├── projects/
-│   └── run-it-back.html  # Project detail template (carousel + video)
-├── css/styles.css        # Dark theme, responsive
-├── js/main.js            # Nav toggle, back-to-top, carousel
+│   └── run-it-back.html  # Project detail page (carousel + video) — linked from a project card
+├── css/styles.css        # Dark theme, responsive, scroll-reveal animations
+├── js/main.js            # Nav toggle, scroll-spy, back-to-top, carousel
 ├── assets/
 │   └── images/           # Your photos (see assets/images/README.txt)
 └── README.md
@@ -27,12 +27,13 @@ houterry.github.io/
 1. **Images:** drop files into `assets/images/` using the names listed in
    `assets/images/README.txt` (or change the `src="…"` in the HTML to match yours).
    Videos and your resume PDF go in `assets/`.
-2. **Text:** the Home hero text and contact info are already filled in from your
-   design. Each stubbed page (Resume / Experience / Travel) has a highlighted
-   `CONTENT SLOT` note marking exactly where to paste yours.
-3. **More projects:** in `index.html` / `projects.html`, copy a `project-card`
-   block and point it at a new page in `projects/` (copy `run-it-back.html` as a
-   starting template).
+2. **Text:** the About section's text and contact info are already filled in from
+   your design. The Experience, Resume, and Travel sections each have a
+   highlighted `CONTENT SLOT` note marking exactly where to paste yours.
+3. **More projects:** in the `#projects` section of `index.html`, copy a
+   `project-card` block and point it at a new page in `projects/` (copy
+   `run-it-back.html` as a starting template — remember to update its back-link
+   and nav links, which point to `../index.html#section`).
 
 ## Deploy to GitHub Pages
 

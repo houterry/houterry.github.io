@@ -15,18 +15,18 @@
   <!-- ============ NAV ============ -->
   <nav class="nav">
     <ul class="nav__links">
-      <li><a href="index.html" class="is-active">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="resume.html">Resume</a></li>
-      <li><a href="experience.html">Experience</a></li>
-      <li><a href="travel.html">Travel</a></li>
+      <li><a href="#about" data-nav="about" class="is-active">About</a></li>
+      <li><a href="#projects" data-nav="projects">Projects</a></li>
+      <li><a href="#experience" data-nav="experience">Experience</a></li>
+      <li><a href="#resume" data-nav="resume">Resume</a></li>
+      <li><a href="#travel" data-nav="travel">Travel</a></li>
     </ul>
     <span class="nav__brand">Terry Hou's Portfolio</span>
     <button class="nav__toggle" aria-label="Toggle menu">&#9776;</button>
   </nav>
 
-  <!-- ============ HERO (split) ============ -->
-  <header class="hero">
+  <!-- ============ ABOUT (hero, split) ============ -->
+  <header class="hero" id="about">
     <div class="hero__panel">
       <h1 class="hero__title">Terry Hou's<br />Portfolio</h1>
 
@@ -39,7 +39,7 @@
           and taking on new challenges.</p>
       </div>
 
-      <a href="projects.html" class="hero__cta reveal">See My Projects!</a>
+      <a href="#projects" class="hero__cta reveal">See My Projects!</a>
 
       <div class="hero__contact reveal">
         <h2>Contact Me!</h2>
@@ -56,43 +56,119 @@
     </div>
   </header>
 
-  <!-- ============ PROJECTS PREVIEW ============ -->
-  <section class="section section--hero-head" id="projects">
-    <h2 class="section__title reveal">My Projects</h2>
-    <p class="section__subtitle reveal">Some Recent Completed/Ongoing Projects</p>
-    <span class="chevron" aria-hidden="true"></span>
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects">
+    <div class="section section--hero-head">
+      <h2 class="section__title reveal">My Projects</h2>
+      <p class="section__subtitle reveal">Some Recent Completed/Ongoing Projects</p>
+      <span class="chevron" aria-hidden="true"></span>
+    </div>
+
+    <div class="projects-grid">
+      <!-- PROJECT CARD — duplicate this block per project.
+           Point href to the detail page, and swap the image. -->
+      <a class="project-card reveal" href="projects/run-it-back.html">
+        <img src="assets/images/run-it-back-thumb.jpg" alt="Run It Back robot"
+             onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+        <div class="project-card__overlay">
+          <h3>Run It Back</h3>
+          <p>150g Vertical spinner — 2nd place, F26 WATbots</p>
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="#">
+        <img src="assets/images/project-2-thumb.jpg" alt="Project 2"
+             onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+        <div class="project-card__overlay">
+          <h3>Project Title</h3>
+          <p>Short description</p>
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="#">
+        <img src="assets/images/project-3-thumb.jpg" alt="Project 3"
+             onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
+        <div class="project-card__overlay">
+          <h3>Project Title</h3>
+          <p>Short description</p>
+        </div>
+      </a>
+    </div>
   </section>
 
-  <div class="projects-grid">
-    <!-- PROJECT CARD — duplicate this block per project.
-         Point href to the detail page, and swap the image. -->
-    <a class="project-card reveal" href="projects/run-it-back.html">
-      <img src="assets/images/run-it-back-thumb.jpg" alt="Run It Back robot"
-           onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
-      <div class="project-card__overlay">
-        <h3>Run It Back</h3>
-        <p>150g Vertical spinner — 2nd place, F26 WATbots</p>
-      </div>
-    </a>
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <div class="page">
+      <h1 class="reveal">Experience</h1>
+      <p class="note reveal">CONTENT SLOT — Experience. Duplicate the <code>.timeline__item</code> block below per role, most recent first.</p>
 
-    <a class="project-card reveal" href="#">
-      <img src="assets/images/project-2-thumb.jpg" alt="Project 2"
-           onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
-      <div class="project-card__overlay">
-        <h3>Project Title</h3>
-        <p>Short description</p>
-      </div>
-    </a>
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__date">Month Year – Month Year</div>
+            <h3>Role / Position</h3>
+            <p class="timeline__org">Company · Location</p>
+            <ul>
+              <li>What you did / accomplished.</li>
+              <li>Another bullet.</li>
+            </ul>
+          </div>
+        </div>
 
-    <a class="project-card reveal" href="#">
-      <img src="assets/images/project-3-thumb.jpg" alt="Project 3"
-           onerror="this.style.display='none'; this.parentElement.style.background='#333';" />
-      <div class="project-card__overlay">
-        <h3>Project Title</h3>
-        <p>Short description</p>
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__date">Month Year – Month Year</div>
+            <h3>Role / Position</h3>
+            <p class="timeline__org">Company · Location</p>
+            <ul>
+              <li>What you did / accomplished.</li>
+              <li>Another bullet.</li>
+            </ul>
+          </div>
+        </div>
       </div>
-    </a>
-  </div>
+    </div>
+  </section>
+
+  <!-- ============ RESUME ============ -->
+  <section id="resume">
+    <div class="page" style="text-align:center;">
+      <h1 class="reveal">Resume</h1>
+      <p class="note reveal" style="text-align:left;">CONTENT SLOT — Resume. Swap the subtitle below and point the button at your PDF.</p>
+
+      <div class="resume-panel reveal">
+        <div class="resume-panel__icon">&#128196;</div>
+        <h2>Terry Hou</h2>
+        <p>2A Environmental Engineering · University of Waterloo</p>
+        <a class="hero__cta" href="assets/terry-hou-resume.pdf" download>Download Resume (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRAVEL ============ -->
+  <section id="travel">
+    <div class="page">
+      <h1 class="reveal">Travel</h1>
+      <p class="note reveal">CONTENT SLOT — Travel. Upload photos to <code>assets/images/</code> and duplicate a tile below per photo.</p>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <img src="assets/images/travel-1.jpg" alt="Travel photo"
+             onerror="this.style.display='none'; this.parentElement.style.background='#222';" />
+      </div>
+      <div class="project-card reveal">
+        <img src="assets/images/travel-2.jpg" alt="Travel photo"
+             onerror="this.style.display='none'; this.parentElement.style.background='#222';" />
+      </div>
+      <div class="project-card reveal">
+        <img src="assets/images/travel-3.jpg" alt="Travel photo"
+             onerror="this.style.display='none'; this.parentElement.style.background='#222';" />
+      </div>
+    </div>
+  </section>
 
   <footer class="footer">© <span id="year"></span> Terry Hou</footer>
 
