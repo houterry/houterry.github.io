@@ -141,7 +141,7 @@ h1, h2, h3 { letter-spacing: -.01em; }
 .hero__intro p { color: var(--text-soft); margin: 0 0 1rem; max-width: 46ch; }
 .hero__cta {
   display: inline-block;
-  margin: 10rem 0 100rem;
+  margin: 10rem 0 10rem;
   background: var(--btn);
   color: var(--btn-text);
   padding: 5rem 5rem;
